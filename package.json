@@ -1,0 +1,12 @@
+{
+  "name": "vifaniya-post-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node bot.js",
+    "test": "node bot.js --test"
+  },
+  "dependencies": {
+    "node-cron": "^3.0.3"
+  }
+}
